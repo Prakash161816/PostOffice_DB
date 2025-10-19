@@ -1,0 +1,375 @@
+/* Global Styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  color: #333;
+}
+
+/* Ensure the main content takes up available space, allowing scrolling if necessary */
+.dashboard-container {
+  flex: 1; /* Allow content to take available space */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  overflow: auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.quick-actions, .shipment-overview, .recent-shipments, .profile-info, .settings-menu, .support-section {
+  margin-bottom: 40px;
+}
+
+/* Quick Actions */
+.quick-actions .action-buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.quick-actions button {
+  margin-top: 0px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.quick-actions .primary-action {
+  background-color: #007bff;
+  color: white;
+}
+
+.quick-actions .secondary-action {
+  background-color: #f1f1f1;
+  color: #007bff;
+}
+
+/* Shipment Overview */
+.shipment-overview .overview-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.recent-shipments {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+.shipment-overview .card h4 {
+  font-size: 1.3rem;
+}
+
+.shipment-overview .card p {
+  font-size: 1.1rem;
+}
+
+/* Recent Shipments */
+.recent-shipments .shipment-list {
+  margin-top: 20px;
+}
+
+.recent-shipments .shipment-item {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.recent-shipments .shipment-item p {
+  margin: 5px 0;
+}
+
+.recent-shipments .view-all {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.recent-shipments .view-all:hover {
+  background-color: #0056b3;
+}
+
+/* Profile Info */
+.profile-info {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.profile-info p {
+  margin: 10px 0;
+}
+
+.profile-info strong {
+  color: #007bff;
+}
+
+/* Settings Menu */
+.settings-menu button {
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.settings-menu button:hover {
+  background-color: #c82333;
+}
+
+.confirmation {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.confirm-delete {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.confirm-delete:hover {
+  background-color: #218838;
+}
+
+/* Support Section */
+.support-section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.support-section button {
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.support-section button:hover {
+  background-color: #0056b3;
+}
+
+.support-section .support-link {
+  display: block;
+  margin-top: 15px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.support-section .support-link:hover {
+  text-decoration: underline;
+}
+
+.logout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout button {
+  display: flex;
+  width: 50%;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout button:hover {
+  color: white;
+  background-color: #dc3545;
+}
+
+.logout button:focus {
+  color: white;
+  background-color: #dc3545;
+}
+
+.profile-info .view-all {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.profile-info .view-all:hover {
+  background-color: #0056b3;
+}
+
+.quick-actions {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.quick-actions button {
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.quick-actions button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .quick-actions .action-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .shipment-overview .overview-cards {
+    flex-direction: column;
+  }
+
+  .shipment-overview .card {
+    max-width: 100%;
+  }
+
+  .recent-shipments .shipment-list {
+    margin-top: 20px;
+  }
+
+  .profile-info, .settings-menu, .support-section {
+    padding: 15px;
+  }
+
+  .confirmation {
+    margin-top: 15px;
+  }
+
+  .confirm-delete {
+    width: 100%;
+  }
+}
+.delete-profile-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #dc3545; /* Red background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.delete-profile-btn:hover {
+  background-color: #c82333; /* Darker red on hover */
+}
+
+.confirm-delete-btn {
+  margin-right: 10px;
+  padding: 10px 20px;
+  background-color: #dc3545; /* Red background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.confirm-delete-btn:hover {
+  background-color: #c82333; /* Darker red on hover */
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.notification-item {
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-support-btn {
+  padding: 10px 20px;
+  margin-top: 20px;
+  background-color: #007bff; /* Blue background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-support-btn:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+.notification-count {
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.notification-count.active {
+  color: red;
+  text-decoration: underline;
+}
+
+/* Modal Button Styling */
+.modal-button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #007bff; /* Blue background for buttons */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modal-button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
